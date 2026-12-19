@@ -1,0 +1,19 @@
+{
+  "name": "bulwark-folder-aliases",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "jszip": "3.10.1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zbyte/bulwark-folder-aliases.git"
+  }
+}

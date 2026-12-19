@@ -1,0 +1,26 @@
+{
+  "ru": {
+    "Bills": "Счета",
+    "Receipts": "Чеки",
+    "Newsletters": "Рассылки",
+    "Public services": "Госуслуги"
+  },
+  "de": {
+    "Bills": "Rechnungen",
+    "Receipts": "Belege",
+    "Newsletters": "Newsletter",
+    "Public services": "Behördenpost"
+  },
+  "fr": {
+    "Bills": "Factures",
+    "Receipts": "Reçus",
+    "Newsletters": "Lettres d’information",
+    "Public services": "Services publics"
+  },
+  "es": {
+    "Bills": "Facturas",
+    "Receipts": "Recibos",
+    "Newsletters": "Boletines",
+    "Public services": "Servicios públicos"
+  }
+}

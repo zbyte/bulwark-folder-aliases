@@ -1,0 +1,22 @@
+{
+  "id": "folder-aliases",
+  "name": "Folder Aliases",
+  "version": "0.3.0",
+  "author": "zbyte",
+  "description": "Edit localized folder labels for multiple languages in the admin plugin panel. Requires Bulwark webmail #2207.",
+  "type": "ui-extension",
+  "permissions": [
+    "admin:config"
+  ],
+  "entrypoint": "index.js",
+  "minAppVersion": "1.23.1",
+  "configSchema": {
+    "mailboxDisplayNamesV1": {
+      "type": "string",
+      "label": "Folder labels (JSON) / Переводы папок (JSON)",
+      "description": "Use the plugin panel or edit this JSON. Reload after saving. / Используйте панель плагина или отредактируйте JSON. После сохранения обновите страницу.",
+      "multiline": true,
+      "default": "{\n  \"ru\": {\n    \"Bills\": \"Счета\",\n    \"Receipts\": \"Чеки\",\n    \"Newsletters\": \"Рассылки\",\n    \"Public services\": \"Госуслуги\"\n  },\n  \"de\": {\n    \"Bills\": \"Rechnungen\",\n    \"Receipts\": \"Belege\",\n    \"Newsletters\": \"Newsletter\",\n    \"Public services\": \"Behördenpost\"\n  },\n  \"fr\": {\n    \"Bills\": \"Factures\",\n    \"Receipts\": \"Reçus\",\n    \"Newsletters\": \"Lettres d’information\",\n    \"Public services\": \"Services publics\"\n  },\n  \"es\": {\n    \"Bills\": \"Facturas\",\n    \"Receipts\": \"Recibos\",\n    \"Newsletters\": \"Boletines\",\n    \"Public services\": \"Servicios públicos\"\n  }\n}"
+    }
+  }
+}
